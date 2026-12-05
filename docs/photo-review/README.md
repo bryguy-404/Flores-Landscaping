@@ -33,7 +33,7 @@ Our Work has **nine comparisons**: three shown first and six behind a native exp
 - Straw-covered ground (IMG_5988, IMG_5997, IMG_6401) and lifted edging/preparation (IMG_7597, IMG_8407, IMG_8409) are labeled in progress, not finished sod or untouched before views.
 - IMG_7990 remains an unpaired project detail. No tree removal is inferred. Original camera tilt is preserved in angled photos.
 - Client-confirmed before mulch frames IMG_8281 and IMG_8285 stay out of their previous Contact/Services hero placements. Their selected after photos remain in place.
-- A clear family/team portrait and client snow-plowing photos are still needed for those dedicated page slots.
+- Client snow-plowing photos are still needed for those dedicated page slots. The About Us introduction uses a centered text layout; no family/team portrait is requested.
 
 ## All batches
 

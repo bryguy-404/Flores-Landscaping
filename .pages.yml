@@ -1028,18 +1028,6 @@ content:
             label: Link Label 3 — EXPLORE OUR SERVICES
             type: string
             required: true
-          - name: text3
-            label: Text 3 — Family owned.
-            type: string
-            required: true
-          - name: text4
-            label: Text 4 — Community minded.
-            type: string
-            required: true
-          - name: text5
-            label: Text 5 — THE PEOPLE BEHIND THE CARE
-            type: string
-            required: true
           - name: text6
             label: Text 6 — YEARS OF
             type: string

@@ -35,7 +35,7 @@ The Services overview carries through the homepage typography, palette, and moti
 
 The seven service pages live at `/services/lawn-care/`, `/services/landscaping/`, `/services/mulch-planting/`, `/services/sod-installation/`, `/services/seasonal-cleanup/`, `/services/trimming/`, and `/services/snow-plowing/`. A shared Astro template gives each page its own introduction, service details, planning guidance, three FAQs, related services, and estimate links. Six service heroes and all six corresponding lower detail sections now use client photos. Both Snow Plowing photo slots retain labeled placeholders. On desktop devices with a mouse or trackpad, hovering over Our Services opens the dropdown, with a short grace period when the pointer leaves. A separate disclosure button also supports click and keyboard controls, while the Our Services link continues to open the overview. The phone menu expands to show the same seven links and scrolls on short screens. Keyboard navigation, Escape, current-page states, and reduced motion are supported.
 
-The About Us page introduces the family-owned business, its experience, approach to property care, and four service-area communities. It uses a candid client work photo in the story section; the family/team portrait remains a labeled placeholder. The header, footer, and homepage About introduction link to it; the existing homepage `#about` section remains available. Copy uses the current company information without adding founder names, a founding year, awards, or a fabricated company timeline. Shared scroll reveals respect reduced-motion preferences.
+The About Us page introduces the family-owned business, its experience, approach to property care, and four service-area communities. Its centered introduction has no team portrait or image placeholder, and the story section uses a client work photo. The header, footer, and homepage About introduction link to it; the existing homepage `#about` section remains available. Copy uses the current company information without adding founder names, a founding year, awards, or a fabricated company timeline. Shared scroll reveals respect reduced-motion preferences.
 
 The Our Work page includes all 83 client batch photos plus the separately supplied IMG_8128 (84 photos) in a responsive masonry gallery. Twelve appear initially, with View all/Show fewer controls, service filters, and visible Before/In progress labels. Captions are kept inside the full-photo viewer, which supports previous/next buttons and arrow keys through the active filter. Nine reviewed before-and-after pairs are available: three initially visible and six expandable. Eight existing videos remain below the gallery. Source mapping is recorded in `docs/photo-review/gallery-manifest.json`; the detailed review preserves pairing evidence and uncertainties.
 
@@ -56,6 +56,8 @@ The videos are local H.264/AAC MP4 assets with fast-start metadata, 720×1280 re
 No React, database, animation library, or component framework is needed for these pages. The animations use CSS, IntersectionObserver, and native scrolling.
 
 ## Cloudflare
+
+Homepage Google reviews use a shared server handler with both Cloudflare Pages and Worker entry points. The current account setup shown by the owner is Pages. See [Google reviews setup](docs/google-reviews-setup.md) for runtime secrets, Pages deployment, selection behavior, and verification.
 
 `wrangler.jsonc` configures a Worker serving static files from `dist/`, with the custom 404 page. Only `/api/*` routes run the Worker first; `/api/contact` handles estimate requests and all marketing pages remain static. The build performs image optimization in Node; no Sharp or Node-only image runtime is needed on Cloudflare. Fonts and photographs are hosted with the site. The email endpoint uses native `fetch` with Resend's API, so it does not require an Astro server adapter or additional runtime package.
 
@@ -80,7 +82,7 @@ For Cloudflare Workers Builds, use `npm run build` for the build command and `np
 
 1. Review Contact and the completed page structure with the client.
 2. Configure the implemented estimate form's Resend sender/recipient and Turnstile keys, then perform an approved delivery test. Follow `docs/contact-setup.md`.
-3. Review the photo and video selections, supply a family/team portrait and unmatched service photos, and clarify reserved sequences in `docs/photo-review/README.md`.
+3. Review the photo and video selections, supply unmatched service photos, and clarify reserved sequences in `docs/photo-review/README.md`.
 4. Complete production content checks, domain setup, email verification, and launch validation.
 
 Resend will need a verified sending domain, a chosen recipient address, and a `RESEND_API_KEY` stored as a Cloudflare secret. Never put an API key in a public frontend variable. No credentials are needed for the current design phase.
@@ -102,7 +104,7 @@ Service areas, experience, licensing/insurance, free estimates, email, and both 
 - `src/scripts/project-comparisons.ts`: accessible comparison controls, and compact project navigation.
 - `src/scripts/home-motion.ts`: homepage autoplay and pause behavior.
 - `src/scripts/scroll-reveals.ts`: shared staggered, reduced-motion-aware scroll reveals.
-- `src/pages/about.astro` / `src/styles/about.css`: About Us content, photo placeholders, and responsive design.
+- `src/pages/about.astro` / `src/styles/about.css`: About Us content, centered introduction, and responsive design.
 - `src/pages/contact.astro` / `src/styles/contact.css`: Contact page, form, service area, and FAQs.
 - `src/data/contact.ts` / `src/scripts/contact-form.ts`: shared form choices, service preselection, verification, and submission states.
 - `worker/index.ts` / `worker/contact.ts`: Cloudflare routing, validation, spam protection, and Resend email handling.

@@ -1,5 +1,12 @@
 # Website verification
 
+## About Us centered introduction — September 26
+
+- Removed the family/team photo placeholder and its caption. Centered the introductory heading, copy, buttons, and company facts, with responsive wrapping. The story section retains its client work photo. Updated project notes so a team portrait is no longer requested.
+- `npm run check`: 36 files, zero errors, warnings, or hints. `npm run build`: all 13 pages generated. `git diff --check` passes.
+- Visually inspected 1440px desktop, 768px tablet, 390px phone, and 320px narrow-phone screenshots. All have centered intro content without horizontal page or heading overflow; About Us contains no remaining image placeholders.
+- Get to Know Us reaches the story below the sticky header, and Explore Our Services opens the Services page. Homepage also loads. Reduced motion keeps the introduction visible. Browser console and runtime error checks are clean; test browser closed.
+
 Homepage checked locally on September 24, 2026; About Us, Our Work, Contact, Services overview, individual service pages, and navigation checked September 25, 2026.
 
 - `npm run check`: 0 errors, 0 warnings, 0 hints.
