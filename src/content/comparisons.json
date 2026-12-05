@@ -97,48 +97,48 @@
   },
   "spring-garden": {
     "title": "A fresh season starts here.",
-    "category": "Spring garden refresh",
+    "category": "Yard  refresh",
     "before": {
-      "image": "/src/assets/client/gallery/img-5290.jpg",
-      "alt": "Leaves and sparse ground cover in a curved bed beside a house before refresh",
+      "image": "/src/assets/63b554bbcb1f41316c41c15f.jpeg",
+      "alt": "Backyard before Walkway Installation ",
       "position": "50% 50%",
       "mobilePosition": "50% 50%"
     },
     "after": {
-      "image": "/src/assets/client/spring-bed-refresh.jpg",
-      "alt": "Fresh red mulch around trees and shrubs beside a green spring lawn",
+      "image": "/src/assets/b3708ab861f195005dd4f162.jpeg",
+      "alt": "Custom flagstone walkway with river rock",
       "position": "50% 50%",
       "mobilePosition": "50% 50%"
     }
   },
   "front-garden": {
-    "title": "Room for something beautiful.",
-    "category": "Garden cleanup & planting",
+    "title": "Pool refill and sod ",
+    "category": "Sod installation ",
     "before": {
-      "image": "/src/assets/client/front-garden-before.jpg",
-      "alt": "Overgrown bed below a blue-shuttered window beside a chain-link fence",
+      "image": "/src/assets/6e1f8f4f36fa65485981ce54.jpeg",
+      "alt": "Backyard following pool removal ",
       "position": "50% 35%",
       "mobilePosition": "50% 35%"
     },
     "after": {
-      "image": "/src/assets/client/front-garden-after.jpg",
-      "alt": "Dark mulch, small shrubs, and a stone border below a blue-shuttered window",
+      "image": "/src/assets/9ea4182ccffc3569066f0cae.jpeg",
+      "alt": "Pool backfill, Grading and Sod Installation ",
       "position": "50% 25%",
       "mobilePosition": "50% 25%"
     }
   },
   "courtyard-mulch": {
     "title": "The finishing touch.",
-    "category": "Courtyard mulch refresh",
+    "category": "Landscaping/Planting ",
     "before": {
-      "image": "/src/assets/client/courtyard-garden.jpg",
-      "alt": "A green courtyard lawn and surrounding beds before the mulch refresh",
+      "image": "/src/assets/7b3f3096fd4f312dd09cc039.jpeg",
+      "alt": "Overgrown Landscape bed ",
       "position": "50% 50%",
       "mobilePosition": "50% 50%"
     },
     "after": {
-      "image": "/src/assets/client/courtyard-after-mulch.jpg",
-      "alt": "Fresh mulch in garden beds around a sunny courtyard lawn",
+      "image": "/src/assets/088fadd83c31af9e3c715287.png",
+      "alt": "Landscape bed renovation and new plant layout ",
       "position": "50% 50%",
       "mobilePosition": "50% 50%"
     }
